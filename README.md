@@ -29,7 +29,7 @@ Menu and messages are translated into English, German, French, Spanish, Japanese
 
 1. Install UE4SS and MogHub as their own instructions describe.
 2. Download `FFR_SharedProgress-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/FFR_SharedProgress/releases/latest) and extract it into
-   `FINAL FANTASY RESONANCE\FFRS\Binaries\Win64\ue4ss\Mods\`
+   your `FINAL FANTASY RESONANCE` game folder (the zip already contains the path `FFRS\Binaries\Win64\ue4ss\Mods\`). With Vortex, install the zip as a mod and deploy.
 3. Start the game. The plugin appears under **Mods** in the main menu.
 
 > **Note:** this mod changes your save permanently. Back up your save first if you might want the old values back.
@@ -45,7 +45,7 @@ The plugin uses the game's own blueprint libraries:
 
 ## AI disclosure
 
-This mod was made by sbstnmrwld with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This mod was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
 - **AI-generated:** the Lua code, the menu translations in `lang/` and this README, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
