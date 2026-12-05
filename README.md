@@ -45,7 +45,7 @@ The plugin uses the game's own blueprint libraries:
 
 ## AI disclosure
 
-This mod was made by sbstnmrwld with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This mod was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
 - **AI-generated:** the Lua code, the menu translations in `lang/` and this README, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
